@@ -29,7 +29,7 @@ Gravity Sync is not developed by or affiliated with the Pi-hole project. This is
 
 ## Setup Steps
 
-1. [Review Gravity Sync Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
+1. [Review System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
 2. [Prepare Your Pi-hole](https://github.com/vmstan/gravity-sync/wiki/Installing#primary-pi-hole)
 3. [Install Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#secondary-pi-hole)
 4. [Configure Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
