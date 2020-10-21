@@ -29,10 +29,10 @@ Gravity Sync is not developed by or affiliated with the Pi-hole project. This is
 
 ## Setup Steps
 
-1. [Read the installation Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
-2. [Prepare your primary Pi-hole host](https://github.com/vmstan/gravity-sync/wiki/Installing#primary-pi-hole)
-3. [Install Gravity Sync to your secondary Pi-hole](https://github.com/vmstan/gravity-sync/wiki/Installing#secondary-pi-hole)
-4. [Configure your Gravity Sync installation](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
-5. [Test your Gravity Sync install](https://github.com/vmstan/gravity-sync/wiki/Installing#execution)
-6. [Automate future synchronizations](https://github.com/vmstan/gravity-sync/wiki/Installing#automation)
+1. [Review Gravity Sync Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
+2. [Prepare Your Pi-hole](https://github.com/vmstan/gravity-sync/wiki/Installing#primary-pi-hole)
+3. [Install Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#secondary-pi-hole)
+4. [Configure Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
+5. [Execute Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#execution)
+6. [Automate Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#automation)
 7. [Profit](https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition)
