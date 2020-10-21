@@ -62,7 +62,7 @@ Make sure to leave the `REMOTE_PASS` variable set to nothing in `gravity-sync.co
 
 This option has been removed from Gravity Sync as of version 3.1.
 
-### Updates
+### Manual Updates
 
 If you manually installed Gravity Sync via `.zip` or `.tar.gz` you will need to download and overwrite the contents of the zip `gravity-sync.sh` file with a newer version. If you've chosen this path, I won't lay out exactly what you'll need to do every time, but you should at least review the contents of the script bundle (specifically the example configuration file) to make sure there are no new additional files or required settings. I do not document the changes from version to version in terms of file layout, because the Git install makes this unnecessary.
 
