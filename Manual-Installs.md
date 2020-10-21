@@ -1,5 +1,3 @@
-# Installation
-
 If you don't want to use the automated installer, you can use git to manually clone Gravity Sync to your _secondary_ Pi-hole server.
 
 ```bash
