@@ -8,7 +8,7 @@ What is better than a [Pi-hole](https://github.com/pi-hole/pi-hole) blocking ads
 
 But if you have more than one Pi-hole in your network you'll want a simple way to keep the list configurations and local DNS settings identical between the two. That's Gravity Sync. With proper preparation it should only take a few minutes to install. Ideally you set up Gravity Sync and forget about it -- and in the long term, it would be awesome if the Pi-hole team made this entire script unnecessary.
 
-## Features
+# Features
 
 Gravity Sync the `gravity.db` database which includes:
 - Blocklist settings with status and comments.
@@ -17,7 +17,7 @@ Gravity Sync the `gravity.db` database which includes:
 - Clients and groups along with any list assignments.
 - The Local DNS Settings feature in Pi-hole (These are stored in a separate `custom.list` file and this can optionally be disabled.)
 
-### Limitations
+## Limitations
 
 Gravity Sync will **not**:
 
