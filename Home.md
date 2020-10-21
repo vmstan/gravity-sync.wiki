@@ -17,7 +17,7 @@ Gravity Sync the `gravity.db` database which includes:
 - Clients and groups along with any list assignments.
 - The Local DNS Settings feature in Pi-hole (These are stored in a separate `custom.list` file and this can optionally be disabled.)
 
-## Limitations
+### Limitations
 
 Gravity Sync will **not**:
 
