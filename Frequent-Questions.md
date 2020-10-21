@@ -14,7 +14,7 @@ These are frequent questions about Gravity Sync implementations. In addition to 
 
 ### How come you don't support DHCP syncing?
 
-- If I’m being honest, it’s because I don’t use Pi-hole for DHCP in my own environment and it’s hard for me to support something I’m not actively using. Same reason why it took me a bit to get around to making Docker work.
+- If I’m being honest, it’s because I don’t use Pi-hole for DHCP in my own environment and it’s hard for me to support something I’m not actively using. This is the same reason why it took me until version 3.1 to get around to making Docker work properly.
 - I’ve also not been confident in my ability to make it work reliability. I find DNS settings change so infrequently in most environments that even polling the sync every 15 minutes is probably overkill. DHCP device leases tend to be a lot more fluid. It’s not just a matter of taking this entire database from this side and putting it over here instead, if a device gets a lease from one server or the other then it disappears.
 
 ### Do you support DietPi, Unraid, LXD, Something Else?
