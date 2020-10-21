@@ -12,4 +12,4 @@ You will want to designate one Pi-Hole as primary and at least one as secondary.
 - The primary Pi-hole is where you'll make most of your configuration changes through the Web UI, doing things such as; manual allow-listing, adding block-lists, device/group management, configuring custom/local network DNS, and changing other list settings.
 - The secondary Pi-hole(s) are where you will install and configure Gravity Sync.
 
-For more information and for reference architectures, please [refer to this document](https://github.com/vmstan/gravity-sync/blob/master/docs/ADVANCED.md#reference-architectures)
+See also: [Reference Architectures](https://github.com/vmstan/gravity-sync/wiki/Reference-Architectures)
