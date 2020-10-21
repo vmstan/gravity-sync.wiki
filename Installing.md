@@ -1,3 +1,5 @@
+Please make sure you've read over the [System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements) prior to beginning your installation.
+
 ### Primary Pi-Hole
 
 Minimal preperation is required on your primary Pi-hole, the installer will mostly check that all dependencies have been met for use.
