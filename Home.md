@@ -20,7 +20,7 @@ Gravity Sync the `gravity.db` database which includes:
 Gravity Sync will **not**:
 
 - Overwrite or sync device specific Pi-hole settings such as the local network configuration.
-- Overwrite or sync the Pi-hole admin/API passwords, not does not leverage these at all.
+- Overwrite or sync the Pi-hole admin/API passwords, nor does not leverage these at all.
 - Overwrite or sync the upstream DNS resolvers, etc.
 - Overwrite or sync DHCP settings or device leases synchronized.
 - Overwrite or sync long term data, query logs, or statistics.
