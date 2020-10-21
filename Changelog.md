@@ -1,0 +1,1 @@
+Please refer to [CHANGELOG.md](https://github.com/vmstan/gravity-sync/blob/master/CHANGELOG.md)
