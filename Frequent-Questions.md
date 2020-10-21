@@ -56,7 +56,7 @@ These are frequent questions about Gravity Sync implementations. In addition to 
 ### Does Gravity Sync work with Pi-hole v5.x?
 
 - Probably.
-- I am pretty good about tracking their releases, and expect that if there are breaking changes I would adapt to those quickly, but I do anticipate any issues.
+- I am pretty good about tracking their releases, and expect that if there are breaking changes I would adapt to those quickly, but I do not anticipate any issues.
 
 ### Why doesn't the Pi-hole project support replication?
 
