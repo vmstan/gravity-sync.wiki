@@ -1,4 +1,4 @@
-The main requirement is Gravity Sync requires two at least separate Pi-hole 5.0 instances and these Pi-hole should be already be deployed and verified to be functional, prior to the installation of Gravity Sync.
+The main requirement is Gravity Sync requires two at least separate Pi-hole 5.0 instances. These Pi-hole should be already be deployed and verified to be functional, prior to the installation of Gravity Sync.
 
 - Only the Linux distributions that Pi-hole is [certified to run on](https://docs.pi-hole.net/main/prerequesites/#supported-operating-systems) are supported. ([More Here](https://github.com/vmstan/gravity-sync/wiki/Frequent-Questions#do-you-support-dietpi-unraid-lxd-something-else))
 - You will need a user account with local administrator privileges on the host OS at each side. This can be a dedicated account or the system's `root` account. 
