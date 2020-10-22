@@ -1,5 +1,3 @@
-# The Changelog
-
 ## 3.1
 
 ### The Container Release
