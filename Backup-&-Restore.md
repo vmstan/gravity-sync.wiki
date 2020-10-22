@@ -10,7 +10,7 @@ By default, seven (7) days worth of backups will be retained in the backup folde
 
 Learn More: [Hidden Figures](https://github.com/vmstan/gravity-sync/wiki/Hidden-Figures#backup_retain)
 
-### The Restore Function
+### Restore Function
 
 ```bash
 ./gravity-sync.sh restore
