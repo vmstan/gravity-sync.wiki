@@ -21,5 +21,3 @@ Added in version 1.6, Gravity Sync can also restore the database on the secondar
 New in version 2.1, when executed this task will ask you to select a previous backup copy (by date) and will use that file to restore. This will stop the Pi-hole services on the local server while the task is completed. After a successful restoration, you will now also be prompted to perform a push operation of the restored database to the primary Pi-hole server.
 
 It's suggested to make sure your local restore was successful before completing the restore operation with the push job.
-
-This function purposefully asks for user interaction to avoid being accidentally automated.
