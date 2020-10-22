@@ -1,3 +1,5 @@
+In addition to any known issues outlined here, please review the [GitHub Issues](https://github.com/vmstan/gravity-sync/issues) page for real time user submitted bugs, enhancements or active/past discussions.
+
 ### Updater Issues
 
 If the built in updater doesn't function as expected, you can manually run the git commands that operate under the covers.
