@@ -2,7 +2,7 @@ Please make sure you've read over the [System Requirements](https://github.com/v
 
 ### Primary Pi-Hole
 
-Limited preparation is required on your primary Pi-hole, the installer will mostly check that all dependencies as laid out in the[System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements) have been met. It will also add a passwordless sudo configuration file for the current user, if it is required. The installer will then exit, and direct you to proceed to the secondary Pi-hole.
+Limited preparation is required on your primary Pi-hole, the installer will mostly check that all dependencies as laid out in the [System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements) have been met. It will also add a passwordless sudo configuration file for the current user, if it is required. The installer will then exit, and direct you to proceed to the secondary Pi-hole.
 
 Login to your _primary_ Pi-hole via SSH, and run the following command:
 
