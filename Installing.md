@@ -29,10 +29,11 @@ The configuration utility will guide you through the process of:
 - Specifying the IP or DNS name of your primary Pi-hole.
 - Specifying the SSH username to connect to your primary Pi-hole.
 - Configuring your key-pair and applying it to your primary Pi-hole.
+- Additional settings, if you choose to perform an advanced installation, when prompted.
 
 The configuration will be saved as `gravity-sync.conf` in the same folder as the script. If you need to make adjustments to your settings in the future, you can edit this file or run the configuration tool to generate a new one.
 
-If you are deploying Gravity Sync to a system using Docker containers, Gravity Sync should detect this and prompt for additional configuration. You can also choose to perform an advanced installation, when prompted.
+If you are deploying Gravity Sync to a system using Docker containers, Gravity Sync should detect this and prompt for additional configuration.
 
 After you're pleased with your configuration, proceed to the Execution phase.
 
