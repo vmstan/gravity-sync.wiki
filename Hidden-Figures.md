@@ -14,6 +14,13 @@ These variables allow you to change the location of the Pi-hole settings folder 
 - Default setting in Gravity Sync is `/etc/pihole`.
 - These variables can be set via `./gravity-sync.sh config` function and required if a Docker install is selected.
 
+### `DNSMAQ_DIR` and `RNSMAQ_DIR`
+
+These variables allow you to change the location of the DNSMASQ settings folder on both the local and remote hosts. This is required for Docker installations of Pi-hole. This directory location should be from the root of the file system and be configured **without** a trailing slash.
+
+- Default setting in Gravity Sync is `/etc/dnsmaq.d`.
+- These variables can be set via `./gravity-sync.sh config` function and required if a Docker install is selected.
+
 ### `PIHOLE_BIN` and `RIHOLE_BIN`
 
 These variables allow you to change the location of the Pi-hole binary folder on both the local and remote hosts. Unless you've done a custom Pi-hole installation, this setting is unlikely to require changes. This directory location should be from the root of the file system and be configured **without** a trailing slash.
@@ -55,6 +62,15 @@ Gravity Sync will prompt to verify user interactivity during push, restore, or c
 Starting in v1.7.0, Gravity Sync manages the `custom.list` file that contains the "Local DNS Records" function within the Pi-hole interface. If you do not want to sync this setting, perhaps if you're doing a multi-site deployment with differing local DNS settings, then you can opt-out of this sync.
 
 - Default setting in Gravity Sync is `0`, change to `1` to exempt `custom.list` from replication.
+- This variable can be set via `./gravity-sync.sh config` function.
+
+### INCLUDE_CNAME
+
+Starting in v2.3.0, Gravity Sync manages the `05-pihole-custom-cname.conf` file that contains the "Local DNS CNAME Record" function within the Pi-hole interface. This is not enabled by default, as the file is only created if you use the feature, and since it was only added in Pi-hole 5.3, existing installations that are upgraded will not automatically enable this sync. 
+
+You cannot enable `INCLUDE_CNAME` if you've also enabled `SKIP_CUSTOM` as the CNAME function is dependent on Local DNS records. You can, however, only replicate the Local DNS Records if you do not intend to leverage CNAME records.
+
+- Default setting in Gravity Sync is `0`, change to `1` to include `05-pihole-custom-cname.conf` in replication.
 - This variable can be set via `./gravity-sync.sh config` function.
 
 ### `DATE_OUTPUT`
