@@ -1,6 +1,4 @@
-***
-* [Changelog](https://github.com/vmstan/gravity-sync/blob/master/CHANGELOG.md)
-***
+### Installation
 * [System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
 * [Preparation Steps](https://github.com/vmstan/gravity-sync/wiki/Installing#primary-pi-hole)
 * [Configuration/Install](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
@@ -15,4 +13,4 @@
 * [Hidden Figures](https://github.com/vmstan/gravity-sync/wiki/Hidden-Figures)
 * [Pull vs Push](https://github.com/vmstan/gravity-sync/wiki/Pull-vs-Push)
 * [Under The Covers](https://github.com/vmstan/gravity-sync/wiki/Under-The-Covers)
-***
+* [Changelog](https://github.com/vmstan/gravity-sync/blob/master/CHANGELOG.md)
