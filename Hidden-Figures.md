@@ -98,7 +98,7 @@ In versions of Gravity Sync prior to 3.1, at execution, Gravity Sync would check
 
 The `./gravity-sync.sh backup` function will retain a defined number of days worth of `gravity.db` and `custom.list` backups.
 
-- Default setting in Gravity Sync is `7`, adjust as desired.
+- Default setting in Gravity Sync is `3`, adjust as desired.
 - This variable can be set via `./gravity-sync.sh config` function.
 
 ### `SSH_PORT`
