@@ -1,1 +1,1 @@
-Sidebar
+* [Changelog](https://github.com/vmstan/gravity-sync/blob/master/CHANGELOG.md)
