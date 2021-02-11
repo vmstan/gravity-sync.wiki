@@ -1,6 +1,6 @@
 <p align="center">
 	<img src="https://vmstan.com/content/images/2021/02/gs-logo.svg" width="300" alt="Gravity Sync"><br>
-<h3>Gravity Sync</h3><br>
+<h1>Gravity Sync</h1>
 <strong>Protecting your network with multiple Pi-hole® running in sync</strong>
 </p>
 
