@@ -20,4 +20,4 @@
 * [Pull vs Push](https://github.com/vmstan/gravity-sync/wiki/Pull-vs-Push)
 
 ### Development
-* [Changelog](https://github.com/vmstan/gravity-sync/blob/master/CHANGELOG.md)
+* [Changelog](https://github.com/vmstan/gravity-sync/wiki/Changelog)
