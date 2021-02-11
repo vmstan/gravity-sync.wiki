@@ -2,7 +2,7 @@
 	<img src="https://vmstan.com/content/images/2021/02/gs-logo.svg" width="300" alt="Gravity Sync">
 </p>
 
-<span align="center"
+<span align="center">
 # Gravity Sync
 </span>
 
