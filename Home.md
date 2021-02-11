@@ -1,6 +1,11 @@
 <p align="center">
-	<img src="https://vmstan.com/content/images/2021/02/gs-logo.svg" width="40%" alt="Gravity Sync">
+	<img src="https://vmstan.com/content/images/2021/02/gs-logo.svg" width="300" alt="Gravity Sync">
 </p>
+
+<span align="center">
+# Gravity Sync
+<strong>Protecting your network with multiple Pi-hole® running in sync</strong>
+</span>
 
 What is better than a [Pi-hole](https://github.com/pi-hole/pi-hole) blocking ads via DNS on your network? That's right, **two** Pi-hole blocking ads on your network! 
 
