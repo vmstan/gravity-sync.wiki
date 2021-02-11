@@ -52,4 +52,4 @@ Please refer to the [Wiki](https://github.com/vmstan/gravity-sync/wiki) for more
 
 - [Frequently Asked Questions](https://github.com/vmstan/gravity-sync/wiki/Frequent-Questions)
 - [Advanced Installation Options](https://github.com/vmstan/gravity-sync/wiki/Under-The-Covers)
-- [Changelog](https://github.com/vmstan/gravity-sync/blob/master/CHANGELOG.md)
+- [Changelog](https://github.com/vmstan/gravity-sync/wiki/Changelog)
