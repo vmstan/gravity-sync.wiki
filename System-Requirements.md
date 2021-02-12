@@ -6,11 +6,16 @@ The main requirement is Gravity Sync requires two at least separate Pi-hole 5.0 
 - If you're not using the `root` account, make sure that the account is a member of either the `sudo` or `wheel` group on both the primary and secondary Pi-hole. Most of the pre-built images available for the Raspberry Pi already have this configured, as does Ubuntu. 
 - During installation, this non-root user will be given [passwordless sudo](https://linuxize.com/post/how-to-run-sudo-command-without-password/) permissions to the system.
 
-#### Docker Pi-hole Installs
+#### Docker Pi-hole
 
 - As of Gravity Sync 3.1, your Pi-hole installs can be a Docker container deployment.
 - Gravity Sync will run directly on the host OS, and not inside of the container image.
 - Only the [official Pi-hole Docker image](https://hub.docker.com/r/pihole/pihole) is supported.
+
+#### Podman Containers
+
+- As of Gravity Sync 3.3, beta support for Podman as a container engine has been introduced.
+- The same restrictions as above for Docker, apply to Podman.
 
 ### Required Components
 
