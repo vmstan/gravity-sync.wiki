@@ -18,7 +18,12 @@ Additionally, this release focuses on making some of the prompts and messages in
 
 #### 3.3.1
 
-- Fixes issue with inverted Advanced Install Options selection [\#163](https://github.com/vmstan/gravity-sync/issues/163)
+- Fixes issue with inverted Advanced Install Options selection. [\#163](https://github.com/vmstan/gravity-sync/issues/163)
+- Changes to documentation included in the GitHub clone package.
+- Moves `gravity-sync.conf.example` file to `templates` folder.
+- Fixes an issue where backups in the previous year would not be deleted automatically. (Making this one less place for 2020 to haunt us all.) [\#167](https://github.com/vmstan/gravity-sync/issues/167)
+- Provisional support for using container images other than the official Pi-hole image. [\#168](https://github.com/vmstan/gravity-sync/issues/168)
+- Three new Star Trek references.
 
 ## 3.2 - The Alias Release
 
