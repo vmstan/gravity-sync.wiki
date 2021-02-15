@@ -25,6 +25,10 @@ Additionally, this release focuses on making some of the prompts and messages in
 - Provisional support for using container images other than the official Pi-hole image. [\#168](https://github.com/vmstan/gravity-sync/issues/168)
 - Three new Star Trek references.
 
+#### 3.3.2
+
+- Fixes issue where Docker Swarm change introduced in 3.3.0 was not properly implemented for remote Docker instances. [\#169](https://github.com/vmstan/gravity-sync/pull/169)
+
 ## 3.2 - The Alias Release
 
 This release now fully supports Pi-hole 5.2, specifically the CNAME replication features that were added. Because the location of these settings is in a new directory that was not previously monitored by Gravity Sync, you will need to opt-in to replication by updating your configuration file to enable support for replicating this.
