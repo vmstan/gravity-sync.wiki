@@ -18,7 +18,7 @@
 * [Frequently Asked Questions](https://github.com/vmstan/gravity-sync/wiki/Frequent-Questions)
 * [Troubleshooting](https://github.com/vmstan/gravity-sync/wiki/Troubleshooting)
 * [Pull vs Push](https://github.com/vmstan/gravity-sync/wiki/Pull-vs-Push)
-* [Alternatives] (https://github.com/vmstan/gravity-sync/wiki/Alternatives)
+* [Alternatives](https://github.com/vmstan/gravity-sync/wiki/Alternatives)
 
 ### Development
 * [Changelog](https://github.com/vmstan/gravity-sync/wiki/Changelog)
