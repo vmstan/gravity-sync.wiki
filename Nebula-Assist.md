@@ -1,3 +1,5 @@
+_This document is specific to an unreleased version of Gravity Sync._
+
 Gravity Sync with Nebula Assist will make a copy of your Domain Database, Local DNS Settings, and CNAME Records files to a public cloud provider. This will enable you to send a copy of your configuration off-site as an external backup, or as a way to synchronize a system that is outside of your local network.
 
 ### Supported Cloud Providers
