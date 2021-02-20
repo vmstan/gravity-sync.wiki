@@ -1,1 +1,1 @@
-# Gravity Sync vs Pi-Hole Cloud-sync
+## Gravity Sync vs Pi-Hole Cloud-sync
