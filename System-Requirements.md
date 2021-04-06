@@ -26,7 +26,7 @@ Pi-hole on its own can be abusive to SD card installs on a Raspberry Pi, due to 
 
 Also the larger your Domain Database is, the increased time it will take to perform these tasks, and perhaps additional risk of corruption due to failed replication.
 
-When using a Raspberry Pi or other similar device as the primary or secondary Pi-hole target, it is suggested that you select well performing storage media. This could be a high quality SD card, but an external flash drive, SSD or even a spinning disk is suggested if available. 
+When using a Raspberry Pi (or other similar device) as the primary or secondary Pi-hole target, it is suggested that you use storage media that can handle the higher IO operations. This _could_ be a high quality SD card, but an external flash drive, SSD or even a spinning disk is suggested, if available. 
 
 If you have failed or inconsistent Gravity Sync replication sessions, that either don't complete the backup or don't pass the integrity check, this is often the root cause. 
 
