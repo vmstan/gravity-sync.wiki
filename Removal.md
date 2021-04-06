@@ -14,7 +14,7 @@ This will remove:
 
 This function will totally wipe out your existing Gravity Sync installation and reset it to the default state for the version you are running. If all troubleshooting of a bad installation fails, this is the command of last resort.
 
-**This will not impact any of the Pi-hole binaries, configuration files, directories, services, etc.** Your Adlist database and Local Custom DNS records will no longer sync, but they will be in the status they were prior to when Gravity Sync was removed.
+**This will not impact any of the Pi-hole binaries, configuration files, directories, services, etc.** Your Domain Database, Local DNS Records and Local DNS CNAMEs will no longer sync, but they will be in the status they were prior to when Gravity Sync was removed.
 
 ### Uninstalling
 
