@@ -32,7 +32,7 @@ This is **not** needed if the automated installer completes successfully.
 
 # Configuration
 
-After you install Gravity Sync to your _secondary Pi-hole_, you will need to create a configuration file. This process will run automatically by the installer.
+After you install Gravity Sync to your _secondary Pi-hole_, you will need to create a configuration file. This process will run automatically by the installer. (It can also be run by executing `./gravity-sync.sh config`)
 
 The configuration utility will guide you through the process of:
 
