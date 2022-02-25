@@ -6,7 +6,6 @@
 
 ### Maintaining
 * [Upgrading](https://github.com/vmstan/gravity-sync/wiki/Updating)
-* [Backup & Restore](https://github.com/vmstan/gravity-sync/wiki/Backup-&-Restore)
 * [Removing](https://github.com/vmstan/gravity-sync/wiki/Removal)
 
 ### Customizing
