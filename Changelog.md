@@ -1,3 +1,17 @@
+## 3.6 - The Thousand Star Release
+
+In celebration of this GitHub repo reaching 1000 ⭐, here is a major rewrite of the `./gravity-sync.sh config` wizard. You are no longer prompted to go into advanced mode as soon as you run the wizard. Most users who have standard installs of Pi-hole on both the local and remote sides will just need to plug in the IP of the remote system, and the SSH username. The guidance for advanced mode has been cleaned up, to hopefully be clearer. Some _really_ advanced settings have been removed from even the advanced part of the wizard. This includes changing the SSH ports, performing ICMP tests, or using a custom RSA keyfile. While these options remain available to users, they now require hand editing the .conf file instead of using the configuration wizard. Instructions for such setups can be found on the [Wiki](https://github.com/vmstan/gravity-sync/wiki).
+
+If the wizard detects you are running Docker or Podman binaries on the local Pi-hole, it will automatically engage the advanced setup. Even if you're not running Pi-hole in a container. This is by design.
+
+There is now an additional way to enable replication of CNAME Records, if you forget to do so in the when running the configuration wizard. `./gravity-sync.sh cname` will enable this flag. If you decide at a later date you turn this off, you can manually edit the configuration file or create a new configuration using the `./gravity-sync.sh config` wizard.
+
+- The ✓ ✗ e ! ? status iconography introduced in 3.0 has been changed slightly to remove the brackets around them, as well as using ∞ » and › to draw more attention to instructions.
+- Lots of references to backup/restore features that were removed in 3.5 have been deleted. The code for restores is now completely removed.
+- Some language has been changed around the script being aborted when it actually exits successfully. Hopefully this is clearer and less, harsh.
+- Remote command timeouts for data copies, integrity checks, and other operation have all been increased to a default of 240 seconds from a variety of different times. This can be customized in your .conf file. This should help with folks who have really large databases or really slow storage.
+- Variety of minor bug fixes and interface cleanup.
+
 ## 3.5 — The Exhausted Release
 
 This release changes the backup retention behavior of Gravity Sync. After successful execution of any replication command, Gravity Sync will now wipe out any files from the `backup` folder. To be clear, this means Gravity Sync will no longer intentionally retain any backups of the Domain Database, Local DNS Records, CNAME Records, after a successful replication.
