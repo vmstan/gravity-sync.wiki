@@ -17,7 +17,7 @@ There is now an additional way to enable replication of CNAME Records, if you fo
 #### 3.6.1
 
 - Changes the way the version variable is determined.
-- Removes the `prep` folder from this repo, so gs-install.sh is no longer part of the installation bundle. The code can be found at https://github.com/vmstan/gs-install allowing me to iterate faster on it outside of the standard Gravity Sync releases.
+- Removes the `prep` folder from this repo, so `gs-install.sh` is no longer part of the installation bundle. The code can be found at https://github.com/vmstan/gs-install allowing me to iterate faster on it outside of the standard Gravity Sync releases.
 
 ## 3.5 — The Exhausted Release
 
