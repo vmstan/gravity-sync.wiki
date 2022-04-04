@@ -24,15 +24,3 @@ One way to get around having logging in two places is by using keepalived and pr
 3. Client queries the single DNS servers, and Pi-hole does it's thing.
 
 You make your configuration changes to the active VIP address and they will be sync'd to the other within the timeframe you establish (here, 15 minutes.)
-
-### Crazy Town
-
-![Crazy Town](https://user-images.githubusercontent.com/3002053/87058406-aa6dcb00-c1cd-11ea-8f64-59c529b00166.png)
-
-For those who really love Pi-hole and Gravity Sync. Combining the best of both worlds.
-
-1. Client requests an IP address from a DHCP server on the network and receives it along with DNS and gateway information back. Two DNS servers (VIPs) are returned to the client.
-2. The VIPs are managed by the keepalived service on each side and will determine which of two Pi-hole responds. You can make your configuration changes to the active VIP address on either side.
-3. Client queries one of the two VIP servers, and the responding Pi-hole does it's thing.
-
-Here we use `./gravity-sync pull` on the secondary Pi-hole at each side, and off-set the update intervals from the main sync.
