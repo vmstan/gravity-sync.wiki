@@ -2,7 +2,7 @@
 
 ### Installation
 * [Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
-* [Preparation](https://github.com/vmstan/gravity-sync/wiki/Installing#primary-pi-hole)
+* [Installing](https://github.com/vmstan/gravity-sync/wiki/Installing)
 * [Configuration](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
 * [Automation](https://github.com/vmstan/gravity-sync/wiki/Installing#automation)
 
