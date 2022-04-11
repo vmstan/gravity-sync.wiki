@@ -1,4 +1,4 @@
-### [4.0](https://github.com/vmstan/gravity-sync/wiki/4.0)
+### [Version Four](https://github.com/vmstan/gravity-sync/wiki/4.0)
 
 ### Installation
 * [Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
