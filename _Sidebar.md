@@ -13,7 +13,6 @@
 ### Customizing
 * [Hidden Figures](https://github.com/vmstan/gravity-sync/wiki/Hidden-Figures)
 * [Reference Architectures](https://github.com/vmstan/gravity-sync/wiki/Reference-Architectures)
-* [Under The Covers](https://github.com/vmstan/gravity-sync/wiki/Under-The-Covers)
 
 ### Help
 * [Frequently Asked Questions](https://github.com/vmstan/gravity-sync/wiki/Frequent-Questions)
