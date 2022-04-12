@@ -26,7 +26,7 @@ These variables allow you to change the file owner of the Pi-hole gravity databa
 These variables allow you to change the name of the Docker container on both the local and remote hosts.
 
 - Default setting in Gravity Sync is `pihole`.
-- These variables can be set via `gravity-sync config` function.
+- These variables are set via `gravity-sync config` function.
 
 ### `GS_SSH_PORT`
 
