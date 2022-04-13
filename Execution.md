@@ -31,17 +31,3 @@ Gravity Sync will perform some checks to help ensure success and then stop befor
 In the event there are configuration changes to the same element (example, `custom.list` changes at both sides) then Gravity Sync will attempt to determine based on timestamps on what side the last changed happened, in which case the latest changes will be considered authoritative and overwrite the other side. Gravity Sync **does not** merge the contents of the files.
 
 If the execution completes, you will now have a synchronized copy of your running `gravity.db`, `custom.list` and `05-pihole-custom-cname.conf` on both Pi-hole.
-
-## Automation
-
-Automation of sync is accomplished by adding an execution of the script to each host's systemd configuration.
-
-```bash
-gravity-sync auto
-```
-
-Automation tasks within systemd are configured by default to run at semi-randomized times on each node. The net effect is replication should happen in under 5 minutes. 
-
-(Replications will also automatically attempt for the first time 2 minutes after either system is rebooted/powered on.)
-
-Now, make another small adjustment to your primary settings and wait until anointed time to see if your changes have been synchronized. If so, profit! If not, start from the beginning. From this point forward any block list changes you make to either instance will quickly be reflected on the peer.
