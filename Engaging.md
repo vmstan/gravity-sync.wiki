@@ -2,7 +2,7 @@ Before you Engage in your first sync, make sure that you have [installed and con
 
 ## Dry Run
 
-You can run a comparison between remote and local databases, which will be non-disruptive, and see if everything has been configured correctly.
+Run a comparison between remote and local databases, which will be non-disruptive, and see if everything has been configured correctly. Do this from both Pi-hole.
 
 ```bash
 gravity-sync compare
@@ -12,7 +12,7 @@ Assuming Gravity Sync runs successfully, it will indicate if there are changes p
 
 ## First Sync
 
-You must now pick the Pi-hole instance that currently has the "authoritative" list of settings and run the following command to send all of those settings to its peer for the first time.
+You must now pick the Pi-hole instance that currently has the "authoritative" list of settings and run the following command to send all of those settings to its peer for the first time. Do this only from the authoritative Pi-hole.
 
 ```bash
 gravity-sync push
