@@ -4,7 +4,8 @@
 * [Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
 * [Installing](https://github.com/vmstan/gravity-sync/wiki/Installing)
 * [Configuration](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
-* [Automation](https://github.com/vmstan/gravity-sync/wiki/Installing#automation)
+* [Execution](https://github.com/vmstan/gravity-sync/wiki/Execution)
+* [Automation](https://github.com/vmstan/gravity-sync/wiki/Automation)
 
 ### Maintaining
 * [Upgrading](https://github.com/vmstan/gravity-sync/wiki/Updating)
