@@ -36,4 +36,4 @@ In the event there are configuration changes to the same element (example, `cust
 
 If the execution completes, you will now have a synchronized copy of your running `gravity.db`, `custom.list` and `05-pihole-custom-cname.conf` on both Pi-hole.
 
-[More on Push vs Pull](https://github.com/vmstan/gravity-sync/wiki/Pull-vs-Push).
+[More on Push vs Pull](https://github.com/vmstan/gravity-sync/wiki/Pull-vs-Push)
