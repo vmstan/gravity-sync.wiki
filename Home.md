@@ -40,7 +40,7 @@ Gravity Sync will **not**:
 1. [Review System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
 2. [Install Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing)
 3. [Configure Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
-4. [Execute Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Execution)
+4. [Execute Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Engaging)
 5. [Automate Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Automation)
 
 ## Disclaimer
