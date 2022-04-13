@@ -18,7 +18,7 @@ You must now pick the Pi-hole instance that currently has the "authoritative" li
 gravity-sync push
 ```
 
-If you do not follow this step, especially if one of your Pi-hole instances is a fresh install, you run the risk of overwriting your current configuration with a default setup or something else less desireable.
+If you do not follow this step, especially if one of your Pi-hole instances is a fresh install, you run the risk of overwriting your current configuration with a default setup or something else less desirable. ([More on Push vs Pull](https://github.com/vmstan/gravity-sync/wiki/Pull-vs-Push))
 
 ## Standard Orbit
 
