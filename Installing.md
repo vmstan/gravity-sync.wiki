@@ -2,7 +2,7 @@ Please make sure you've read over the [System Requirements](https://github.com/v
 
 Prior to making any major changes to your Pi-hole setup, including an install of Gravity Sync, you should take a backup of your configuration through the Pi-hole Teleport function. 
 
-- In the web interface or via CLI `pihole -a -t`
+- In the web interface under `Settings > Teleporter > Backup`
 
 ## Installation Script
 
