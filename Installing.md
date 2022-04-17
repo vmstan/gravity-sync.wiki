@@ -1,6 +1,8 @@
 Please make sure you've read over the [System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements) prior to beginning your installation.
 
-Prior to install, you should also take a backup of your configuration through the Pi-hole Teleport function. (In the web interface or via CLI `pihole -a -t`)
+Prior to making any major changes to your Pi-hole setup, including an install of Gravity Sync, you should take a backup of your configuration through the Pi-hole Teleport function. 
+
+- In the web interface or via CLI `pihole -a -t`
 
 ## Installation Script
 
