@@ -14,6 +14,7 @@
 ### Customizing
 * [Hidden Figures](https://github.com/vmstan/gravity-sync/wiki/Hidden-Figures)
 * [Reference Architectures](https://github.com/vmstan/gravity-sync/wiki/Reference-Architectures)
+* [DHCP Replication](https://github.com/vmstan/gravity-sync/wiki/DHCP-Replication)
 
 ### Help
 * [Frequently Asked Questions](https://github.com/vmstan/gravity-sync/wiki/Frequent-Questions)
