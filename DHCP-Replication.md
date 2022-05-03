@@ -2,7 +2,7 @@ Starting in Gravity Sync 4, replication of static DHCP assignments is now suppor
 
 ## Managing Scopes
 
-You will need to think about how to lay out your DHCP assignments before using redundant DHCP servers. DHCP replication has been tested with Gravity Sync using a shared/split scope architecture. FTLDNS/DNSMASQ allows both Pi-hole systems to assign addresses that are listed in their static DHCP assignments, but also to have a range of IP addresses that are unique to their side. 
+You will need to think about how to lay out your DHCP assignments before using redundant DHCP servers. DHCP replication has been tested with Gravity Sync using a shared/split scope architecture. FTLDNS/DNSMASQ allows both Pi-hole systems to assign addresses that are listed in their static DHCP assignments, but also to have a range of IP addresses that are unique to their side.
 
 ### Example Network
 
@@ -40,3 +40,9 @@ Devices that exist on the network but do not generally interact with other devic
 Later, Pi-hole 2 goes down for maintenance. When Michael's iPhone attempts to renew it's current IP address, it cannot reach the DHCP server. After a while the lease expires and since it still cannot reach Pi-hole 2 so it sends another broadcast looking for a new address. This time Pi-hole 1 responds, with an address of `192.168.1.100` for the iPhone.
 
 Since other devices aren't connecting directly to Michael's iPhone anything, there is only a brief disruption to Michael.
+
+## Additional Considerations
+
+- Only devices that are part of the shared scope and have a static assignment will respond to local DNS requests by both Pi-hole. Otherwise only the Pi-hole that assigned the lease will know what the device's DNS address is.
+- Make sure you disable DHCP on your router if you intend to use DHCP assignments via Pi-hole.
+- Make sure you disable conditional forwarding on your Pi-hole if you're assigning addresses via the Pi-hole.
