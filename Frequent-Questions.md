@@ -14,10 +14,6 @@ Redundancy.
 
 No.
 
-### Do you sync DHCP?
-
-No.
-
 ### Do you support $ALT_PLATFORM?
 
 Yes, and no.
