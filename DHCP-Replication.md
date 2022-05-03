@@ -19,7 +19,7 @@ Shared Scope: `192.168.1.50-192.168.1.99`
 Split Scope 1: `192.168.1.100-192.168.1.149`
 Split Scope 2: `192.168.1.150-192.168.1.199` 
 
-### Shared Scope
+## Shared Scope
 
 Devices that we want to have consistent IP addresses will need to be part of the Shared Scope, which will then be managed by Gravity Sync. These are any devices on your network that you want to be able to lookup via name resolution within your local network, or that you want to always have the same IP to provide services to other devices on the network.
 
@@ -31,7 +31,7 @@ If `plex-server.home.net` attempts to renew it's lease but the Pi-hole that it p
 
 There is no disruption to user services.
 
-### Split Scopes
+## Split Scopes
 
 Devices that exist on the network but do not generally interact with other devices via DNS or static IP assignments, can obtain leases from either Pi-hole. 
 
